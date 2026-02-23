@@ -8,4 +8,4 @@ export interface Question {
   follow_up: string;
 }
 
-export type AppView = 'home' | 'play' | 'chat';
+export type AppView = 'home' | 'dive-intro' | 'play' | 'chat' | 'origin' | 'finale' | 'message';
